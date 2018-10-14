@@ -2,7 +2,7 @@
 Unity 2018.3 introduced new prefab workflow which includes [prefab variants](https://blogs.unity3d.com/ru/2018/09/13/unity-2018-3-beta-get-early-access-now/). Inspector for prefab variant asset shows only base prefab for the variant. Thus understanding of prefab variants inheritance can become a hard task as user have to select base prefab in the inspector to check its base etc. Prefab variants editor window adresses this issue via showing all prefab variants inheritance chains in one go via tree view.
 
 ### How to use
-Access project settings select window via Unity toolbar: **Window->Pump Editor->Scene Open**.
+Access project settings select window via Unity toolbar: **Window->Pump Editor->Prefab Variants**.
 
 ![prefab-variants-editor-window](https://user-images.githubusercontent.com/5451929/46916736-1d461400-cff1-11e8-8cbd-c064051724c0.jpg)
 
