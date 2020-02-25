@@ -1,6 +1,7 @@
 [Home](https://github.com/rfadeev/pump-editor/wiki)
 
 **Editor Windows**
+* [Built-in Define Directives](Built-in-define-directives-editor-window)
 * [Force Reserialize Assets](Force-Reserialize-Assets-Editor-Window)
 * [Prefab Variants](Prefab-Variants-Editor-Window)
 * [Presets Browser](Presets-Browser-Window)
