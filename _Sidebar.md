@@ -6,6 +6,7 @@
 * [Prefab Variants](Prefab-Variants-Editor-Window)
 * [Presets Browser](Presets-Browser-Window)
 * [Project Settings Select](Project-Settings-Select-Editor-Window)
+* [Project Templates](Project-templates-editor-windows)
 * [Scene Open](Scene-Open-Editor-Window)
 
 **Shortcuts**
