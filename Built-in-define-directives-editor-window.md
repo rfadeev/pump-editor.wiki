@@ -4,4 +4,8 @@ Unity has several built-in defines described as [platform dependent compilation]
 ### How to use
 Access editor window via Unity toolbar: **Window->Pump Editor->Built-in Define Directives**.
 
+![built-in-defines-0](https://user-images.githubusercontent.com/5451929/76699825-1478d680-66ec-11ea-8de4-6f56d5078e51.jpg)
+
 Use search field to search defines by name.
+
+![built-in-defines-1](https://user-images.githubusercontent.com/5451929/76699866-63bf0700-66ec-11ea-8021-d8cfa75d7f6e.jpg)
