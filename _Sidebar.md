@@ -2,6 +2,7 @@
 
 **Editor Windows**
 * [Built-in Define Directives](Built-in-define-directives-editor-window)
+* [Compilation-Editor-Window](Compilation-Editor-Window)
 * [Force Reserialize Assets](Force-Reserialize-Assets-Editor-Window)
 * [Prefab Variants](Prefab-Variants-Editor-Window)
 * [Presets Browser](Presets-Browser-Window)
