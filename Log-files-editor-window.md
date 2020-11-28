@@ -4,7 +4,7 @@ Unity editor allows to open editor log via console window. However, there is no 
 # How to use
 Open editor window via **Window->Pump Editor->Log files**.
 
-![pump-editor-log-files-window](https://user-images.githubusercontent.com/5451929/100515428-73985180-317c-11eb-81b8-feabff7879f8.PNG)
+![pump-editor-log-files-window](https://user-images.githubusercontent.com/5451929/100516572-21a7f980-3185-11eb-90fc-7b00a69dc5dd.PNG)
 
 Use "Log path to console" button to print log file path to Unity console. Use "Open directory" to open directory containing log file. Use "Open file" to open log file with editor. You can also select log file path in text field to copy it directly.
 
