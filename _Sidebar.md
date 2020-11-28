@@ -2,7 +2,7 @@
 
 **Editor Windows**
 * [Built-in Define Directives](Built-in-define-directives-editor-window)
-* [Compilation-Editor-Window](Compilation-Editor-Window)
+* [Compilation](Compilation-Editor-Window)
 * [Force Reserialize Assets](Force-Reserialize-Assets-Editor-Window)
 * [Log files](https://github.com/rfadeev/pump-editor/wiki/Log-files-editor-window)
 * [Prefab Variants](Prefab-Variants-Editor-Window)
